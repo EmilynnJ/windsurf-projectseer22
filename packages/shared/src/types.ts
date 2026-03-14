@@ -1,11 +1,13 @@
 // Type definitions for SoulSeer
 
-export type UserRole = 'client' | 'reader' | 'admin';
-export type ReadingType = 'chat' | 'voice' | 'video';
-export type ReadingStatus = 'pending' | 'accepted' | 'in_progress' | 'completed' | 'cancelled';
-export type TransactionType = 'top_up' | 'reading_charge' | 'paid_message' | 'payout' | 'adjustment';
-export type PaymentStatus = 'pending' | 'paid' | 'failed' | 'refunded';
-export type ForumCategory = 'General' | 'Readings' | 'Spiritual Growth' | 'Ask a Reader' | 'Announcements';
+import { 
+  UserRole, 
+  ReadingType, 
+  ReadingStatus, 
+  TransactionType, 
+  PaymentStatus, 
+  ForumCategory 
+} from './schema.js';
 
 // Database model types (inferred from Drizzle schema)
 export interface User {
